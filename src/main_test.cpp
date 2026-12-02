@@ -9,8 +9,8 @@
 //#define CATCH_CONFIG_RUNNER
 //#define CATCH_AMALGAMATED_CUSTOM_MAIN
 #include <iostream>
-#include "..\tests\catch_amalgamated.hpp"
-#include "..\src\fac.h"
+#include "../tests/catch_amalgamated.hpp"
+#include "../src/fac.h"
 using namespace std;
 
 #ifdef CATCH_AMALGAMATED_CUSTOM_MAIN
