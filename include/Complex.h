@@ -72,9 +72,4 @@ class Complex {
   
   
 }; // Complex class declaration
-<<<<<<< HEAD
 #endif
-=======
-
-#endif COMPLASA_H
->>>>>>> 5b2fb685372aeb36197092cd722396d1db3f95a1
