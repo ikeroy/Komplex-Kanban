@@ -1,8 +1,9 @@
 .vscode
-*.out
 *.bundle
 
 # build files
-build/
+build*/
 build-release/
 build-debug/
+*.o
+*.out
