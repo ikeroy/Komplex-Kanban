@@ -55,4 +55,6 @@ class Complex {
   
   
   
-} // Complex class declaration
+}; // Complex class declaration
+
+#endif COMPLASA_H
