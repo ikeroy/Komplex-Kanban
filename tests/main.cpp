@@ -1,7 +1,7 @@
 /*
 
   Compile with: g++ main.cpp ../src/fac.cpp catch_amalgamated
-  Runn with ./a.out
+  Run with ./a.out
 
 */
 

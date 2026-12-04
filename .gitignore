@@ -1,4 +1,15 @@
 .vscode
+<<<<<<< HEAD
 *.out
 *.bundle
 build*/
+=======
+*.bundle
+
+# build files
+build*/
+build-release/
+build-debug/
+*.o
+*.out
+>>>>>>> 5b2fb685372aeb36197092cd722396d1db3f95a1
