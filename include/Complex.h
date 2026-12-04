@@ -18,6 +18,22 @@ Modified : _______
 using namespace std;
 
 class Complex {
+    double re, im;
+    //-------------------------------------------- CONSTRUCTORS --------------------------------------------------------
+
+    /**
+     * Default constructor
+     * @author Ike Roy
+     */
+    Complex();
+    /**
+     * Default constructor with re and im params
+     * @param r The real part of the number
+     * @param im The optional imaginary part of the number, defaults to 0
+     * @author Ike Roy
+     */
+    Complex(double r, double i = 0.0);
+
 
     //----------------------------------------- OPERATOR OVERLOADS -----------------------------------------------------
 
@@ -55,4 +71,5 @@ class Complex {
   
   
   
-} // Complex class declaration
+}; // Complex class declaration
+#endif
