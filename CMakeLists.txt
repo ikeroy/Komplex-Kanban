@@ -10,11 +10,32 @@ add_library(fac STATIC src/fac.cpp)
 target_include_directories(fac PUBLIC src)
 
 # Library: Complex
-add_library(Complex STATIC include/Complex.cpp)
-target_include_directories(Complex PUBLIC src)
+#add_library(Complex STATIC include/Complex.cpp)
+#target_include_directories(Complex PUBLIC src)
 
 # Program: hello
-add_executable(complasa_runner src/complasa_runner.cpp)
-target_include_directories(complasa_runner PRIVATE include/)
-target_link_libraries(complasa_runner PRIVATE fac)
-target_link_libraries(complasa_runner PRIVATE Complex)
+#add_executable(complasa_runner src/complasa_runner.cpp)
+#target_include_directories(complasa_runner PRIVATE include/)
+#target_link_libraries(complasa_runner PRIVATE fac)
+#target_link_libraries(complasa_runner PRIVATE Complex)
+
+# Library: Complex (Lab 2 stubs, Lab 3 real code). One .cpp per function in lib/
+file(GLOB COMPLASA_SOURCES CONFIGURE_DEPENDS lib/*.cpp)
+add_library(complasa STATIC ${COMPLASA_SOURCES})
+target_include_directories(complasa PUBLIC include)
+target_compile_options(complasa PRIVATE -Wall -Wextra)
+
+# Library: Catch2 (not ours, so no warning flags)
+add_library(catch2_amalgamated STATIC tests/catch_amalgamated.cpp)
+target_include_directories(catch2_amalgamated PUBLIC tests)
+
+# Program: all unit tests. One test_*.cpp per function in tests/
+file(GLOB TEST_SOURCES CONFIGURE_DEPENDS tests/test_*.cpp)
+add_executable(complasa_tests ${TEST_SOURCES})
+
+target_link_libraries(complasa_tests PRIVATE complasa fac catch2_amalgamated)
+target_compile_options(complasa_tests PRIVATE -Wall -Wextra)
+
+# Register with CTest
+enable_testing()
+add_test(NAME all_unit_tests COMMAND complasa_tests)
