@@ -32,10 +32,6 @@ public:
     double im() const { return im_; }
 
     Complex& operator+=(const Complex& rhs);
-
-    // Getter methods
-    double getRe();
-    double getIm();
     /**
      * Wrapper for the constructor with params
      * @param r The real part of the number

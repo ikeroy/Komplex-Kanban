@@ -14,23 +14,14 @@ Complex::Complex(double r, double i) {
     im_ = i;
 }
 
-void aComp(double r) {
+void Complex::aComp(double r) {
     Complex(r, 0.0);
 }
 
-void aComp(double r, double im) {
+void Complex::aComp(double r, double im) {
     Complex(r, im);
 }
 
-double Complex::getRe() {
-    return re_;
-}
-
-double Complex::getIm() {
-    return im_;
-}
-
-// STUBS
 Complex operator+(const Complex&, const Complex&) {
     return Complex(kNaN, kNaN);
 }
