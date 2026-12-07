@@ -25,7 +25,6 @@ inline constexpr double kNaN = std::numeric_limits<double>::quiet_NaN();
 class Complex {
     //-------------------------------------------- CONSTRUCTORS --------------------------------------------------------
 public: 
-    Complex() {}
     Complex(double re = 0.0, double im = 0.0) : re_(re), im_(im) {}
 
     double re() const { return re_; }
@@ -76,7 +75,23 @@ public:
     Complex sin(const Complex& z);
 
     // Input and output
+    
+    /**
+     * Returns the absolute value (sqrt(a^2+b^2)) of com
+     * @param os the output stream
+     * @param z the complex number
+     * @return the output stream
+     * @author Brian Park
+     */
     friend std::ostream& operator<<(std::ostream& os, const Complex& z);
+
+    /**
+     * Returns the absolute value (sqrt(a^2+b^2)) of com
+     * @param is the input stream
+     * @param z the complex number
+     * @return the input stream
+     * @author Brian Park
+     */
     friend std::istream& operator>>(std::istream& is, Complex& z);
   
 private:
