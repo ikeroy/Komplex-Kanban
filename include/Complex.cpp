@@ -14,6 +14,14 @@ Complex::Complex(double r, double i) {
     im_ = i;
 }
 
+double abs(const Complex& com) {
+    return sqrt(com.im() * com.im() + com.re()*com.re());
+}
+
+
+
+
+
 void Complex::aComp(double r) {
     Complex(r, 0.0);
 }

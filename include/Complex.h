@@ -50,34 +50,12 @@ public:
 
     //----------------------------------------- OPERATOR OVERLOADS -----------------------------------------------------
 
-    /**
-     * Returns the real part of comlpex number
-     * @param com The complex number to find the real part of
-     * @return complex.real
-     * @author Samarth Bhat
-     */
-    friend double real(const Complex& com);
-    /**
-     * Returns the imaginary part of complex number
-     * @param com The complex number to find the real part of
-     * @return complex.imaginary
-     * @author Samarth Bhat
-     */
-      friend double imag(const Complex& com);
   
   
   
   
   
       //------------------------------------- ARITHMETIC LIBRARY FUNCTIONS -------------------------------------------
-
-    /**
-     * Returns the absolute value (sqrt(a^2+b^2)) of com
-     * @param com the complex number to find the absolute value of
-     * @return the absolute value of com
-     * @author Samarth Bhat
-     */
-    friend double abs(const Complex& com);
 
 
     // Arithmetic
