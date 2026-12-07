@@ -7,12 +7,17 @@ inline constexpr double kNaN = std::numeric_limits<double>::quiet_NaN();
 
 class Complex {
 public:
+    Complex() {}
     Complex(double re = 0.0, double im = 0.0) : re_(re), im_(im) {}
 
     double re() const { return re_; }
     double im() const { return im_; }
 
     Complex& operator+=(const Complex& rhs);
+
+    // Getter methods
+    double getRe();
+    double getIm();
 
 private:
     double re_;

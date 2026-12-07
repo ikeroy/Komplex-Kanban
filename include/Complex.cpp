@@ -5,13 +5,13 @@ using namespace std;
 double re, im;
 
 Complex::Complex() {
-    re = 0.0;
-    im = 0.0;
+    re_ = 0.0;
+    im_ = 0.0;
 }
 
 Complex::Complex(double r, double i) {
-    re = r;
-    im = i;
+    re_ = r;
+    im_ = i;
 }
 
 void aComp(double r) {
@@ -22,14 +22,10 @@ void aComp(double r, double im) {
     Complex(r, im);
 }
 
-double real(const Complex& com) {
-    return com.re;
+double Complex::getRe() {
+    return re_;
 }
 
-double imag(const Complex& com) {
-    return com.im;
-}
-
-double abs(const Complex& com) {
-    return sqrt(com.re * com.re + com.im * com.im);
+double Complex::getIm() {
+    return im_;
 }
