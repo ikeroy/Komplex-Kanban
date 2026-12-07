@@ -14,6 +14,14 @@ Complex::Complex(double r, double i) {
     im = i;
 }
 
+void aComp(double r) {
+    Complex(r, 0.0);
+}
+
+void aComp(double r, double im) {
+    Complex(r, im);
+}
+
 double real(const Complex& com) {
     return com.re;
 }

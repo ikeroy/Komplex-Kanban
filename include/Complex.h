@@ -34,6 +34,20 @@ public:
      * @author Ike Roy
      */
     Complex(double r, double i = 0.0);
+    /**
+     * Wrapper for the constructor with params
+     * @param r The real part of the number
+     * @author Ike Roy
+     */
+    void aComp(double r);
+        /**
+     * Wrapper for the constructor with params
+     * @param r The real part of the number
+     * @param im The imaginary part of the number
+     * @author Ike Roy
+     */
+    void aComp(double r, double im);
+    
 
 
     //----------------------------------------- OPERATOR OVERLOADS -----------------------------------------------------
