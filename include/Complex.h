@@ -82,30 +82,32 @@ public:
      * @author Samarth Bhat
      */
     friend double abs(const Complex& com);
+
+
+    // Arithmetic
+    friend Complex operator+(const Complex& a, const Complex& b);
+    friend Complex operator*(const Complex& a, const Complex& b);
+    friend Complex operator/(const Complex& a, const Complex& b);
+
+    // Functions that return a real number
+    double abs(const Complex& z);
+    double norm(const Complex& z);
+    double arg(const Complex& z);
+
+    // Functions that return a Complex
+    Complex conj(const Complex& z);
+    Complex exp(const Complex& z);
+    Complex sqrt(const Complex& z);
+    Complex log(const Complex& z);
+    Complex sin(const Complex& z);
+
+    // Input and output
+    friend std::ostream& operator<<(std::ostream& os, const Complex& z);
+    friend std::istream& operator>>(std::istream& is, Complex& z);
   
 private:
     double re_;
     double im_;
 }; // Complex class declaration
 
-// Arithmetic
-Complex operator+(const Complex& a, const Complex& b);
-Complex operator*(const Complex& a, const Complex& b);
-Complex operator/(const Complex& a, const Complex& b);
-
-// Functions that return a real number
-double abs(const Complex& z);
-double norm(const Complex& z);
-double arg(const Complex& z);
-
-// Functions that return a Complex
-Complex conj(const Complex& z);
-Complex exp(const Complex& z);
-Complex sqrt(const Complex& z);
-Complex log(const Complex& z);
-Complex sin(const Complex& z);
-
-// Input and output
-std::ostream& operator<<(std::ostream& os, const Complex& z);
-std::istream& operator>>(std::istream& is, Complex& z);
 #endif
