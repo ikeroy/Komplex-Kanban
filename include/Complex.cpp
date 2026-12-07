@@ -8,6 +8,16 @@ double abs(const Complex& com) {
     return sqrt(com.im() * com.im() + com.re()*com.re());
 }
 
+double arg(const Complex& com) {
+    return atan(com.im() / com.re());
+}
+
+double norm(const Complex& com) {
+    return (com.im() * com.im() + com.re()*com.re());
+}
+
+
+
 void Complex::aComp(double r) {
     Complex(r, 0.0);
 }

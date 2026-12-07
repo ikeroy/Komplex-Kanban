@@ -66,7 +66,7 @@ public:
     // Functions that return a real number
     double abs(const Complex& z);
     double norm(const Complex& z);
-    double arg(const Complex& z);
+    double arg(const Complex& z); // Angle of a complex number
 
     // Functions that return a Complex
     Complex conj(const Complex& z);
