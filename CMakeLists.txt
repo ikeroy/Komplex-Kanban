@@ -10,8 +10,8 @@ add_library(fac STATIC src/fac.cpp)
 target_include_directories(fac PUBLIC src)
 
 # Library: Complex
-#add_library(Complex STATIC include/Complex.cpp)
-#target_include_directories(Complex PUBLIC src)
+add_library(Complex STATIC include/Complex.cpp)
+target_include_directories(Complex PUBLIC src)
 
 # Program: hello
 #add_executable(complasa_runner src/complasa_runner.cpp)

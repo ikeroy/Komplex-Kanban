@@ -4,16 +4,6 @@ using namespace std;
 
 double re, im;
 
-Complex::Complex() {
-    re_ = 0.0;
-    im_ = 0.0;
-}
-
-Complex::Complex(double r, double i) {
-    re_ = r;
-    im_ = i;
-}
-
 void aComp(double r) {
     Complex(r, 0.0);
 }
