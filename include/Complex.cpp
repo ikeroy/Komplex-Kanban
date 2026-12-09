@@ -32,7 +32,6 @@ Complex operator/(const Complex& a, const Complex& b) {
     return Complex(kNaN, kNaN);
 }
 
-
 std::ostream& operator<<(std::ostream& os, const Complex& z) {
     return os << "(" << std::to_string(z.re()) << "," << std::to_string(z.im()) << ")";
 }

@@ -57,22 +57,10 @@ public:
       //------------------------------------- ARITHMETIC LIBRARY FUNCTIONS -------------------------------------------
 
 
-    // Arithmetic
+    // Arithmetic operators
     friend Complex operator+(const Complex& a, const Complex& b);
     friend Complex operator*(const Complex& a, const Complex& b);
     friend Complex operator/(const Complex& a, const Complex& b);
-
-    // Functions that return a real number
-    double abs(const Complex& z);
-    double norm(const Complex& z);
-    double arg(const Complex& z); // Angle of a complex number
-
-    // Functions that return a Complex
-    Complex conj(const Complex& z);
-    Complex exp(const Complex& z);
-    Complex sqrt(const Complex& z);
-    Complex log(const Complex& z);
-    Complex sin(const Complex& z);
 
     // Input and output
     
@@ -98,5 +86,18 @@ private:
     double re_;
     double im_;
 }; // Complex class declaration
+
+// Functions that return a real number
+double abs(const Complex& z);
+double norm(const Complex& z);
+double arg(const Complex& z); // Angle of a complex number
+
+// Functions that return a Complex
+
+Complex exp(const Complex& z);
+Complex sqrt(const Complex& z);
+Complex log(const Complex& z);
+Complex sin(const Complex& z);
+Complex conj(const Complex& z);
 
 #endif
