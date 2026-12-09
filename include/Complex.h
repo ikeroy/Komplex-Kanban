@@ -1,0 +1,104 @@
+/*
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Title : Complex
+Author : _________
+URL : NA
+Description : The complex class for complex numbers, and the functions that can be used upon them
+Created : _______
+Modified : _______
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+*/
+
+#ifndef COMPLASA_H
+#define COMPLASA_H
+
+#include <iostream>
+#include <iosfwd>
+#include <limits>
+//#include <complex>
+
+
+using namespace std;
+
+inline constexpr double kNaN = std::numeric_limits<double>::quiet_NaN();
+
+class Complex {
+    //-------------------------------------------- CONSTRUCTORS --------------------------------------------------------
+public: 
+    Complex(double re = 0.0, double im = 0.0) : re_(re), im_(im) {}
+
+    double re() const { return re_; }
+    double im() const { return im_; }
+
+    Complex& operator+=(const Complex& rhs);
+    /**
+     * Wrapper for the constructor with params
+     * @param r The real part of the number
+     * @author Ike Roy
+     */
+    void aComp(double r);
+        /**
+     * Wrapper for the constructor with params
+     * @param r The real part of the number
+     * @param im The imaginary part of the number
+     * @author Ike Roy
+     */
+    void aComp(double r, double im);
+    
+
+
+    //----------------------------------------- OPERATOR OVERLOADS -----------------------------------------------------
+
+  
+  
+  
+  
+  
+      //------------------------------------- ARITHMETIC LIBRARY FUNCTIONS -------------------------------------------
+
+
+    // Arithmetic operators
+    friend Complex operator+(const Complex& a, const Complex& b);
+    friend Complex operator*(const Complex& a, const Complex& b);
+    friend Complex operator/(const Complex& a, const Complex& b);
+
+    // Input and output
+    
+    /**
+     * Returns the absolute value (sqrt(a^2+b^2)) of com
+     * @param os the output stream
+     * @param z the complex number
+     * @return the output stream
+     * @author Brian Park
+     */
+    friend std::ostream& operator<<(std::ostream& os, const Complex& z);
+
+    /**
+     * Returns the absolute value (sqrt(a^2+b^2)) of com
+     * @param is the input stream
+     * @param z the complex number
+     * @return the input stream
+     * @author Brian Park
+     */
+    friend std::istream& operator>>(std::istream& is, Complex& z);
+  
+private:
+    double re_;
+    double im_;
+}; // Complex class declaration
+
+// Functions that return a real number
+double abs(const Complex& z);
+double norm(const Complex& z);
+double arg(const Complex& z); // Angle of a complex number
+
+// Functions that return a Complex
+
+Complex exp(const Complex& z);
+Complex sqrt(const Complex& z);
+Complex log(const Complex& z);
+Complex sin(const Complex& z);
+Complex conj(const Complex& z);
+Complex tanh(const Complex& z);
+
+#endif
