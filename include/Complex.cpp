@@ -24,22 +24,3 @@ void Complex::aComp(double r, double im) {
     Complex(r, im);
 }
 
-Complex operator+(const Complex&, const Complex&) {
-    return Complex(kNaN, kNaN);
-}
-
-Complex operator/(const Complex& a, const Complex& b) {
-    return Complex(kNaN, kNaN);
-}
-
-std::ostream& operator<<(std::ostream& os, const Complex& z) {
-    return os << "(" << std::to_string(z.re()) << "," << std::to_string(z.im()) << ")";
-}
-
-std::istream& operator>>(std::istream& is, Complex& z) {
-    double re = 0.0, im = 0.0;
-    if (is >> re >> im) {
-        z = Complex(re, im);
-    }
-    return is; 
-}
