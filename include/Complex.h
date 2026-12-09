@@ -99,5 +99,6 @@ Complex sqrt(const Complex& z);
 Complex log(const Complex& z);
 Complex sin(const Complex& z);
 Complex conj(const Complex& z);
+Complex tanh(const Complex& z);
 
 #endif
