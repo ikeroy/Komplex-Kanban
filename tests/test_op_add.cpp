@@ -9,7 +9,7 @@ TEST_CASE("operator+ adds real and imaginary parts", "[add]") {
     SECTION("opposites cancel to zero") {
         CHECK_COMPLEX(Complex(-1.0, 2.0) + Complex(1.0, -2.0), 0.0, 0.0);
     }
-    SECTION("a plain number on the left, as in 1 + z") {
+    SECTION("a plain number on the left") {
         CHECK_COMPLEX(1 + Complex(0.0, 2.0), 1.0, 2.0);
     }
 }

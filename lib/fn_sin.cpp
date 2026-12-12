@@ -3,6 +3,6 @@
 
 
 // Returns a complex number given psolar coordinates using cis
-Complex sin(const Complex) {
+Complex sin(const Complex&) {
     return Complex(kNaN, kNaN);
 }

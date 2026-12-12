@@ -4,7 +4,7 @@ TEST_CASE("operator/ divides real and imaginary parts", "[div]") {
     SECTION("two complex numbers") {
         Complex a(1.0, 0.0), b(1.0, 2.0);      // Arrange
         Complex quotient = a / b;                    // Act
-        CHECK_COMPLEX(quotient, 1/5, -2/5);           // Assert
+        CHECK_COMPLEX(quotient, 1.0/5.0, -2.0/5.0);           // Assert
     }
     SECTION("real numbers divide") {
         CHECK_COMPLEX(Complex(1.0, 0.0) / Complex(5.0, 0.0), 1/5, 0.0);
