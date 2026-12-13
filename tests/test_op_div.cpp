@@ -7,9 +7,9 @@ TEST_CASE("operator/ divides real and imaginary parts", "[div]") {
         CHECK_COMPLEX(quotient, 1.0/5.0, -2.0/5.0);           // Assert
     }
     SECTION("real numbers divide") {
-        CHECK_COMPLEX(Complex(1.0, 0.0) / Complex(5.0, 0.0), 1/5, 0.0);
+        CHECK_COMPLEX(Complex(1.0, 0.0) / Complex(5.0, 0.0), 1.0/5.0, 0.0);
     }
     SECTION("imaginary numbers divide and result in a real number") {
-        CHECK_COMPLEX(Complex(0.0, 5.0) / Complex(0.0, 2.0), 5/2, 0.0);
+        CHECK_COMPLEX(Complex(0.0, 5.0) / Complex(0.0, 2.0), 5.0/2.0, 0.0);
     }
 }
