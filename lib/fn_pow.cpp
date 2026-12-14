@@ -1,5 +1,4 @@
 #include "Complex.h"
-#include <climits>
 #include <cmath>
 
 Complex pow(double b, const Complex exponent) {
