@@ -2,8 +2,8 @@
 #include "Complex.h"
 
 TEST_CASE("abs", "[abs]") {
-    SECTION("3+4i") {
-        Complex a(3.0, 4.0);      // Arrange
+    SECTION("3-4i") {
+        Complex a(3.0, -4.0);      // Arrange
         double ab = abs(a);                    // Act
         CHECK_REAL(ab, 5.0);        // Assert
     }
