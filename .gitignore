@@ -4,6 +4,7 @@
 *.bundle
 build*/
 *.bundle
+evidence*
 
 # build files
 build*/
